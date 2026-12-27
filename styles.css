@@ -1722,11 +1722,12 @@ button, a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   border-radius: 2px;
 }
 
 .p-left {
-  left: 6%;
+  left: 14%;
   top: 28px;
   transform: rotate(-14deg);
   animation: bobMini 5.2s ease-in-out infinite alternate;
@@ -1811,6 +1812,7 @@ button, a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
 }
 
 .gallery-caption {

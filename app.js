@@ -9,11 +9,11 @@
     'You are warmly invited to celebrate the wedding of Fenil Mali & Shivani Mali (12–14 February 2027, Surat, Gujarat).';
 
   const GALLERY_ITEMS = [
-    { src: 'assets/images/gallery/gallery-1.jpg', caption: 'Promised forever, hand in hand' },
-    { src: 'assets/images/gallery/gallery-2.jpg', caption: 'Walking into a new beginning together' },
-    { src: 'assets/images/gallery/gallery-3.jpg', caption: 'Sacred symbols of our union' },
-    { src: 'assets/images/gallery/gallery-4.jpg', caption: 'Quiet moments by the heritage palace' },
-    { src: 'assets/images/gallery/gallery-5.jpg', caption: 'Royal maroon & antique gold traditions' },
+    { src: 'assets/images/gallery/gallery-1.jpg?v=2', caption: 'Golden sunshine & endless smiles together' },
+    { src: 'assets/images/gallery/gallery-2.jpg?v=2', caption: 'Laughter that feels like home' },
+    { src: 'assets/images/gallery/gallery-3.jpg?v=2', caption: 'Every glance says forever' },
+    { src: 'assets/images/gallery/gallery-4.jpg?v=2', caption: 'Lost in a moment of love' },
+    { src: 'assets/images/gallery/gallery-5.jpg?v=2', caption: 'Glowing brighter side by side' },
   ];
 
   const CALENDAR_EVENTS = {

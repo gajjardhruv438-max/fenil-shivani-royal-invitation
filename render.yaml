@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: fenil-shivani-wedding-invitation
+    runtime: static
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /assets/audio/*.m4a
+        name: Content-Type
+        value: audio/mp4
+      - path: /assets/audio/*.m4a
+        name: Accept-Ranges
+        value: bytes
+      - path: /assets/audio/*.mp3
+        name: Accept-Ranges
+        value: bytes
+      - path: /assets/images/*
+        name: Cache-Control
+        value: public, max-age=604800
+      - path: /assets/images/gallery/*
+        name: Cache-Control
+        value: public, max-age=604800
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

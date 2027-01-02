@@ -2,9 +2,9 @@ Custom Background Music & Photos
 ================================
 
 1. Active Wedding Song:
-   The exact audio track extracted from your reference video is already
-   installed and playing automatically on loop:
-   - assets/audio/wedding-song.m4a (399 KB, 51.6s, 48 kHz lossless AAC)
+   The exact audio track extracted from your latest uploaded video
+   (Video-36200.mp4) is installed and playing automatically on loop:
+   - assets/audio/wedding-song.m4a (381.1 KB, 46.3s, 44.1 kHz lossless AAC)
 
    To swap to another song anytime (e.g. a full MP3):
    - Replace `assets/audio/wedding-song.m4a` with your audio file (or delete it

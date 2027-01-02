@@ -9,7 +9,7 @@
 
 (function () {
   const CUSTOM_AUDIO_CANDIDATES = [
-    'assets/audio/wedding-song.m4a',
+    'assets/audio/wedding-song.m4a?v=2',
     'assets/audio/kanmaniye.mp3',
     'assets/audio/kanmaniye.m4a',
     'assets/audio/wedding-music.mp3',
